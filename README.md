@@ -1,4 +1,5 @@
-# Linear_Regression
+# Linear_Regression_Machine_Learnning_model
+
 Linear regression is a fundamental statistical and machine learning technique that models the relationship between a dependent variable (output) and one or more independent variables (inputs) as a straight line, aiming to predict outcomes by finding the "best fit" line that minimizes errors (residuals) between predicted and actual data points
 
 This project demonstrates how to build, train, evaluate, and deploy a Linear Regression machine learning model to predict employee salaries based on their years of experience.
